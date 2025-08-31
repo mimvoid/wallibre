@@ -1,0 +1,55 @@
+@import "normalize.css";
+
+:root {
+  --bg: #0b1224;
+  --fg: #f2eae5;
+  --gray: #22243a;
+  --accent: #f5b0ab;
+
+  --border-radius: 4px;
+
+  color-scheme: dark light;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+}
+
+body > header,
+footer {
+  background-color: var(--gray);
+  padding: 0.25rem 1rem;
+}
+
+main {
+  min-height: 100vh;
+}
+
+main .intro {
+  text-align: center;
+}
+main header {
+  margin-block: 3rem;
+}
+
+.search-box {
+  display: inline-block;
+  border-radius: var(--border-radius);
+  border: 1px solid var(--accent);
+  padding: 0.5em;
+
+}
+.search-box input {
+  background-color: transparent;
+  border: none;
+}
+
+h1 {
+  margin-block: 0.15em;
+  font-size: 5rem;
+  font-weight: bold;
+}
+.subtitle {
+  margin-block: 0.5em;
+}

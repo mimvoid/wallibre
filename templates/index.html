@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+{{ template "head.html" . }}
+<body>
+  {{ template "header.html" . }}
+  <main>
+    <div class="intro">
+      <header>
+        <h1>Wallibre</h1>
+        <p class="subtitle">Collection of redistributable wallpapers</p>
+      </header>
+      <form>
+        <div class="search-box">
+          <input id="search" type="search" placeholder="Search..." />
+          <button id="search-submit">
+
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <div id="wallpaper-grid">
+
+    </div>
+  </main>
+  {{ template "footer.html" . }}
+</body>
+</html>
