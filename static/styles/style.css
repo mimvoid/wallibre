@@ -1,3 +1,4 @@
+@import "fonts.css";
 @import "normalize.css";
 
 :root {
@@ -5,6 +6,9 @@
   --fg: #f2eae5;
   --gray: #22243a;
   --accent: #f5b0ab;
+
+  --heading-font: Ubuntu, "Ubuntu Sans", Helvetica, Arial, sans-serif;
+  --body-font: "Open Sans", "Nunito Sans", Nunito, Helvetica, Arial, sans-serif;
 
   --border-radius: 4px;
 
@@ -14,6 +18,7 @@
 body {
   background-color: var(--bg);
   color: var(--fg);
+  font-family: var(--body-font);
 }
 
 body > header,
@@ -45,10 +50,18 @@ main header {
   border: none;
 }
 
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--heading-font);
+}
+
 h1 {
   margin-block: 0.15em;
   font-size: 5rem;
-  font-weight: bold;
 }
 .subtitle {
   margin-block: 0.5em;
